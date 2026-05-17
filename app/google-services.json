@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "150727261323",
+    "project_id": "siridhanyahub-feafa",
+    "storage_bucket": "siridhanyahub-feafa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150727261323:android:6dae20ab430e9eab0c288e",
+        "android_client_info": {
+          "package_name": "com.prajwal.siridhanyahub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOC94UG8KeEf8bBVFjEV8sBYNbHIeyr6c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
